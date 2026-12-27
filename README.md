@@ -1,5 +1,7 @@
 # SCPG MAX — スーパー計算練習ゲーム（ドパガキ仕様フォーク）
 
+[アプリを開く](https://yosssie.github.io/scpg-max/)
+
 元のアプリ：[yosssie/scpg](https://github.com/yosssie/scpg) ／ このフォークは気持ちよさ増量版です。
 
 小学生向けの計算練習アプリです。ブラウザ上で動作し、インストールは不要です。
